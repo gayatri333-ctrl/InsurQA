@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+transformers
+pdfplumber
+anthropic
+rank_bm25
+reportlab
+pydantic
+python-dotenv

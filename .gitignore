@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env*
+backend/.env
+*.sqlite3
+*.db
+data/
+chroma/
+vector_store/
+*_out.txt
+*_test.txt
+backend_out.txt
+chroma_test.txt
+st_test.txt
+ingest_out.txt
