@@ -34,3 +34,22 @@ This triggers the local LLM and NLI models against a 30-question curated eval se
 
 **Summary of Eval Logic**:
 The harness measures the recall capacity of the system to identify unverified claims in trap questions. Proper RAG limits generation against bad assumptions—by bucketing uncertain information into Low-Confidence tiers.
+
+
+## Prerequisites
+
+Before running InsurQA, ensure the following tools and credentials are available:
+
+- Python 3 with pip for backend setup.
+- Node.js and npm for frontend setup.
+- An Anthropic API key for accessing the Claude API.
+- Git for cloning and managing the repository.
+
+## Security Notes
+
+- Never commit API keys, passwords, or other sensitive credentials to the repository.
+- Store API keys securely using environment variables.
+- Do not share your Anthropic API key publicly.
+- Keep sensitive configuration files out of version control.
+- Review your changes before pushing them to GitHub to ensure no secrets are exposed.
+
